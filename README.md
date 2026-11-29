@@ -128,6 +128,5 @@ The sample program exercises:
 
 GitHub: [@devparthsarthi](https://github.com/devparthsarthi)
 
----
 
-This project is intended for learning low-level memory management, allocation strategies, fragmentation, pointer arithmetic, and Windows system programming in C.
+
